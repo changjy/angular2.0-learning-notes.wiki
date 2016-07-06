@@ -26,3 +26,49 @@ ngModel即是NgControlName指令的属性，也是它的事件，所以下面 �
 <input type="text" ngControl="user" [(ngModel)]="data.user">
 //等价于
 <input type="text" ngControl="user" [ngModel]="data.user" (ngModel)="data.user">
+
+
+
+
+import {Component} from "angular2/core";
+import {bootstrap} from "angular2/platform/browser";
+import {CORE_DIRECTIVES,FORM_DIRECTIVES} from "angular2/common";
+
+@Component({
+	selector:"ez-app",
+	directives:[CORE_DIRECTIVES,FORM_DIRECTIVES],
+	template:`
+		<form>
+			<ul>
+				<li>姓名：<input type="text" ngControl="name" [(ngModel)]="data.name"></li>
+				<li>姓别：
+					<select ngControl="gender" [(ngModel)]="data.gender">
+						<option value="Male">男</option>
+						<option value="Female">女</option>
+					</select>
+				</li>
+				<li>地址：<input type="text" ngControl="address" [(ngModel)]="data.address"></li>
+				<li>电话：<input type="text" ngControl="telephone" [(ngModel)]="data.telephone"></li>
+				<li>已婚：<input type="checkbox" ngControl="marriage" [(ngModel)]="data.marriage"></li>
+			</ul>
+		</form>
+		<pre>{{decode(data)}}</pre>
+	`,
+	styles:[`
+		form{background:#e1f5fe;}
+		ul{list-style:none;padding:10px;margin:0px;}
+		li{line-height:30px;}
+	`]
+})
+class EzApp{
+	constructor(){
+		this.data = {
+			name : "whoami"
+		};
+	}
+	decode(val){
+		return JSON.stringify(val,null,"\t");
+	}
+}
+
+bootstrap(EzApp);
