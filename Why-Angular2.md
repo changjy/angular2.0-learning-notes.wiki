@@ -19,3 +19,17 @@ AngularJS当初是提供给设计人员用来快速构建HTML表单的一个内�
 想想5年前......现在的计算模式已经发生了显著地变化，到处都是手机和平板。Angular1.x没有针对移动 应用特别优化，并且缺少一些关键的特性，比如：缓存预编译的视图、触控支持等。
 
 简单易用
+
+说实话，Angular1.x太复杂了，学习曲线太陡峭了，这让人望而生畏。Angular团队希望在Angular2中将复杂性 封装地更好一些，让暴露出来的概念和开发接口更简单。
+
+
+<!doctype html>
+<html>
+<head>
+	<meta charset="utf-8">
+    <title>why angular2</title>
+</head>
+<body>
+	<h1>Why Angular2?</h1>
+</body>
+</html>
