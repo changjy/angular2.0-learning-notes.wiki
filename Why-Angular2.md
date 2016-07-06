@@ -1,6 +1,6 @@
-# 学习 Angular2，做下笔记~~
+### # 学习 Angular2，做下笔记~~
 
-# 学习网站，汇智网：http://www.hubwiz.com/class/567a414e660c92d638a68bf3
+### # 学习网站，汇智网：http://www.hubwiz.com/class/567a414e660c92d638a68bf3
 
 ### Why Angular2
 Angular1.x显然非常成功，那么，为什么要剧烈地转向Angular2？
